@@ -132,7 +132,6 @@ upower
 usbutils
 vesktop-bin
 vulkan-radeon
-webkit2gtk-4.1
 wget
 which
 wireplumber
