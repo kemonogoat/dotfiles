@@ -1,0 +1,8 @@
+#!/bin/bash
+f="$(realpath "$1")"; mkdir -p ~/Applications; [ "$(dirname "$f")" != "$HOME/Applications" ] && mv -n -- "$f" ~/Applications/ && f="$HOME/Applications/$(basename "$f")"
+chmod +x "$f"; n="$(basename "$f")"; n="${n%.*}"; n="${n,,}"; n="${n// /-}"
+t="$(mktemp -d)"; cd "$t" || exit 1; "$f" --appimage-extract >/dev/null 2>&1
+d="$(ls squashfs-root/*.desktop 2>/dev/null | head -1)"; [ -z "$d" ] && { echo "sin .desktop interno" >&2; exit 1; }
+i="$(readlink -f squashfs-root/.DirIcon)"; mkdir -p ~/.local/share/icons/appimage ~/.local/share/applications; ext="${i##*.}"; cp -L "$i" ~/.local/share/icons/appimage/"$n"."$ext" 2>/dev/null
+sed -e "s|^Exec=.*|Exec=\"$f\" %U|" -e "s|^Icon=.*|Icon=$HOME/.local/share/icons/appimage/$n.$ext|" -e "/^TryExec=/d" "$d" > ~/.local/share/applications/appimage-"$n".desktop
+rm -rf "$t"; update-desktop-database ~/.local/share/applications 2>/dev/null

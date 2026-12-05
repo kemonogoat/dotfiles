@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=PowerOff
+Exec=systemctl poweroff
+Icon=system-shutdown
+Type=Application
+Terminal=false
+Categories=System;

@@ -1,0 +1,27 @@
+[preferences]
+desktop-is-home-dir=true
+show-hidden-files=false
+
+[preview-pane]
+pane-width=263
+
+[search]
+search-reverse-sort=false
+search-sort-column='name'
+
+[window-state]
+devices-expanded=true
+geometry='1366x749+0+19'
+maximized=false
+my-computer-expanded=true
+network-expanded=false
+saved-active-tab-left=0
+saved-active-tab-right=0
+saved-split-view=false
+saved-tabs-left=['file:///home/ender/Downloads']
+saved-tabs-right=@as []
+side-pane-view='places'
+sidebar-bookmark-breakpoint=0
+sidebar-width=180
+start-with-menu-bar=false
+start-with-sidebar=true

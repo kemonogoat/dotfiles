@@ -1,0 +1,8 @@
+[Nemo Action]
+Name=Extraer aquí
+Comment=Extraer en la carpeta actual
+Exec=bsdtar -xf %F -C %P
+Selection=s
+Quote=double
+Extensions=zip;tar;gz;tgz;bz2;xz;zst;7z;rar;iso;
+Icon-Name=extract-archive

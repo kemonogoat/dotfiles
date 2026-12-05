@@ -1,0 +1,9 @@
+#!/bin/sh
+export QT_QPA_PLATFORMTHEME=qt6ct
+xwallpaper --zoom $HOME/Pictures/Wallpaper/deltarune.png
+xrdb -merge ~/.Xresources
+xsetroot -name "kmngt@dwm"
+dbus-update-activation-environment --systemd DISPLAY XAUTHORITY XDG_CURRENT_DESKTOP=dwm
+# Bluetooth: arrancar el servicio al iniciar si no está apagado con el interruptor
+for d in /sys/class/rfkill/rfkill*; do [ "$(cat "$d/type")" = bluetooth ] && [ "$(cat "$d/soft")" = 0 ] && sudo -n systemctl start bluetooth; done
+exec dwm

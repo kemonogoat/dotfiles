@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Reboot
+Exec=systemctl reboot
+Icon=system-reboot
+Type=Application
+Terminal=false
+Categories=System;

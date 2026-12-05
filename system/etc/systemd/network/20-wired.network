@@ -1,0 +1,14 @@
+[Match]
+Name=eno1
+
+[Network]
+DHCP=yes
+LLMNR=no
+MulticastDNS=no
+
+# El cable siempre gana al Wi-Fi (métrica más baja = más prioridad)
+[DHCPv4]
+RouteMetric=100
+
+[IPv6AcceptRA]
+RouteMetric=100

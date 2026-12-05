@@ -1,0 +1,4 @@
+#!/bin/bash
+cd "$(dirname "$1")" || exit 1
+a=(); for f in "$@"; do a+=("$(basename "$f")"); done
+bsdtar --format zip -cf "${a[0]}.zip" "${a[@]}"

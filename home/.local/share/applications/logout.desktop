@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=LogOut
+Exec=/bin/sh -c "kill -TERM $(pgrep -u $USER -x dwm)"
+Icon=system-log-out
+Type=Application
+Terminal=false
+Categories=System;

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Neovim
+Comment=Edit with Neovim
+Exec=st -e nvim %f
+Terminal=false
+Type=Application
+Icon=nvim
+MimeType=text/plain;
+Categories=Utility;TextEditor;

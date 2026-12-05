@@ -1,0 +1,6 @@
+*.bak*
+/dwm
+*.o
+*.orig
+*.rej
+/st

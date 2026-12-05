@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+st -c st-center -t "st-center" -g 100x28 &

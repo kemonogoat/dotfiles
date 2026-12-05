@@ -1,0 +1,8 @@
+[Nemo Action]
+Name=Integrar AppImage
+Comment=Añadir al menú de rofi
+Exec=/home/ender/.local/bin/integrar-appimage %F
+Selection=s
+Quote=double
+Extensions=AppImage;appimage;
+Icon-Name=application-x-executable-symbolic

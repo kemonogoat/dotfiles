@@ -1,0 +1,8 @@
+@theme "kemonogoatdark"
+configuration {
+    drun-display-format: "{name}";
+    icon-theme: "Papirus-Dark";
+}
+
+//@theme "/usr/share/rofi/themes/Monokai.rasi"
+

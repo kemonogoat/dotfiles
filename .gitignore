@@ -1,0 +1,7 @@
+*.o
+*.bak*
+*.orig
+*.rej
+/src/dwm/dwm
+/src/st/st
+home/.local/share/icons/hicolor/

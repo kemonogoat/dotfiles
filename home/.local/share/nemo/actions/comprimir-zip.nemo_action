@@ -1,0 +1,8 @@
+[Nemo Action]
+Name=Comprimir en ZIP
+Comment=Crear un .zip aquí
+Exec=/home/ender/.local/bin/zip-here %F
+Selection=any
+Quote=double
+Extensions=any;dir;
+Icon-Name=package-x-generic-symbolic
