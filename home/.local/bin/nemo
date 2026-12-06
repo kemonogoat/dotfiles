@@ -1,0 +1,16 @@
+#!/bin/sh
+# Wrapper de Nemo: gvfs solo vive mientras Nemo está abierto.
+# La sesión exporta GIO_USE_VFS=local para que nada más despierte a gvfs.
+unset GIO_USE_VFS
+
+# Si Nemo ya está abierto, solo pasarle la ventana/ruta nueva
+if pgrep -x nemo >/dev/null; then
+    exec /usr/bin/nemo "$@"
+fi
+
+/usr/bin/nemo "$@"
+
+# Nemo cerrado: apagar gvfs y sus monitores
+systemctl --user stop gvfs-daemon.service gvfs-metadata.service \
+    gvfs-udisks2-volume-monitor.service gvfs-mtp-volume-monitor.service \
+    gvfs-gphoto2-volume-monitor.service 2>/dev/null
