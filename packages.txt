@@ -9,6 +9,7 @@ fontconfig
 freetype2
 git
 github-cli
+gnome-keyring
 imagemagick
 iwd
 libx11

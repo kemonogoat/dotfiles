@@ -44,6 +44,7 @@ firefox
 fuse2
 git
 github-cli
+gnome-keyring
 gparted
 gst-libav
 gst-plugin-pipewire

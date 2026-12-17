@@ -1019,7 +1019,7 @@ getsystraywidth()
 	Client *i;
 	if(showsystray)
 		for(i = systray->icons; i; w += i->w + systrayspacing, i = i->next) ;
-	return w ? w + systrayspacing : 1;
+	return w ? w : 1; /* sin hueco extra contra el borde derecho */
 }
 
 int
@@ -2411,7 +2411,7 @@ updatesystray(void)
 		if (i->mon != m)
 			i->mon = m;
 	}
-	w = w ? w + systrayspacing : 1;
+	w = w ? w : 1; /* sin hueco extra contra el borde derecho */
 	x -= w;
 	XMoveResizeWindow(dpy, systray->win, x, m->by, w, bh);
 	wc.x = x; wc.y = m->by; wc.width = w; wc.height = bh;
