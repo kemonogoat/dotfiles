@@ -1,5 +1,5 @@
 [Default Applications]
-x-scheme-handler/discord=vesktop.desktop
+x-scheme-handler/discord=sunbird.desktop
 x-scheme-handler/bitwarden=bitwarden.desktop
 inode/directory=nemo.desktop
 application/zip=xarchiver.desktop
@@ -41,7 +41,7 @@ x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 x-scheme-handler/discord-1216669957799018608=discord-1216669957799018608.desktop
 
 [Added Associations]
-x-scheme-handler/discord=vesktop.desktop;
+x-scheme-handler/discord=sunbird.desktop;
 x-scheme-handler/bitwarden=bitwarden.desktop;Bitwarden.desktop;
 x-scheme-handler/http=firefox.desktop;userapp-Waterfox-P5SMW3.desktop;
 x-scheme-handler/https=firefox.desktop;userapp-Waterfox-P5SMW3.desktop;

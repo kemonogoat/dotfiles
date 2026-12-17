@@ -131,7 +131,6 @@ unrar
 unzip
 upower
 usbutils
-vesktop-bin
 vulkan-radeon
 wget
 which
